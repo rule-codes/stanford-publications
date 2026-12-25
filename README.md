@@ -1,4 +1,4 @@
-# stanford
+# stanford-publications
 
 Shared root namespace for Stanford documents.
 
@@ -8,8 +8,8 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ## Install
 
-- `.package(url: "https://github.com/rule-codes/stanford", branch: "main")`
-- `.product(name: "Stanford", package: "stanford")`
+- `.package(url: "https://github.com/rule-codes/stanford-publications", branch: "main")`
+- `.product(name: "Stanford", package: "stanford-publications")`
 
 ## Products
 
