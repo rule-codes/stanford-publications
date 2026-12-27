@@ -1,5 +1,7 @@
 # stanford-publications
 
+Not affiliated with, endorsed by or certified by Stanford University.
+
 Shared root namespace for Stanford documents.
 
 Class: standard.
